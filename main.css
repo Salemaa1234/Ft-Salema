@@ -1,0 +1,82 @@
+  ul {
+        margin-left: 80%;
+
+    }
+    h1{
+        color: antiquewhite;
+    }
+
+    a {
+        color: white;
+    }
+    img{
+        height: 300px;
+    }
+    .cont{
+        background-color: rgb(223, 231, 235);
+        height: 200px;
+        width: 180vh;
+
+    }
+    .form{
+        box-shadow: 2px 2px 5px 7px rgb(162, 162, 165);
+        padding: 10px;
+       margin-left: 20%;
+
+    }
+
+    .text1{
+        background-color: chocolate;
+        border-radius: 100%;
+        color:aliceblue;
+        width:50px ;
+        text-align: center;
+        margin-left: 40%;
+    }
+     .text2{
+        background-color: rgb(44, 13, 145);
+        border-radius: 100%;
+        color: aliceblue;
+        width:50px ;
+         text-align: center;
+            margin-left: 40%;
+    }
+     .text3{
+        background-color: rgb(21, 125, 52);
+        border-radius: 100%;
+        color: white;
+        width:50px ;
+         text-align: center;
+            margin-left: 40%;
+
+    }
+     .text4{git init
+
+        background-color: rgb(21, 7, 102);
+        width:50px ;
+        color: aliceblue;
+         text-align: center;
+        margin-left: 40%;
+     }
+     #b{
+        /* display: none; */
+        position: fixed;
+        right:25px ;
+        bottom:25px;
+        background-color: blue;
+        border-radius: 10px;
+        border: none;
+        color: aliceblue;
+     }
+     .dark{
+        background-color: black;
+        color: aliceblue;
+     }
+     button{
+        background-color: blue;
+        color: aliceblue;
+        border-radius: 10px;
+        border: none;
+
+
+     }
